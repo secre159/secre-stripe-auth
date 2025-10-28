@@ -1,6 +1,9 @@
 # Backup folder with unencrypted source
 .source_backup/
 
+# Update cooldown marker
+.update_cooldown
+
 # Python cache
 __pycache__/
 *.pyc
